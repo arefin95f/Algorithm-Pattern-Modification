@@ -1,0 +1,101 @@
+2026-07-21 13:17:42,263 | INFO | d2.py:1882 | Starting statistical analysis: 20 patterns, 30 iterations
+2026-07-21 13:17:42,263 | INFO | d2.py:1886 | Testing pattern: AGAT
+2026-07-21 13:17:43,178 | INFO | d2.py:1899 |   Progress: 10/30
+2026-07-21 13:17:44,025 | INFO | d2.py:1899 |   Progress: 20/30
+2026-07-21 13:17:44,811 | INFO | d2.py:1899 |   Progress: 30/30
+2026-07-21 13:17:44,813 | INFO | d2.py:1929 |   Standard: 0.0219 ms | Adaptive: 0.0730 ms | Speedup: 0.30x | t-test p=0.000000 | ANOVA p=0.000000
+2026-07-21 13:17:44,814 | INFO | d2.py:1886 | Testing pattern: CGAT
+2026-07-21 13:17:45,759 | INFO | d2.py:1899 |   Progress: 10/30
+2026-07-21 13:17:46,555 | INFO | d2.py:1899 |   Progress: 20/30
+2026-07-21 13:17:47,398 | INFO | d2.py:1899 |   Progress: 30/30
+2026-07-21 13:17:47,400 | INFO | d2.py:1929 |   Standard: 0.0213 ms | Adaptive: 0.0918 ms | Speedup: 0.23x | t-test p=0.000000 | ANOVA p=0.000000
+2026-07-21 13:17:47,400 | INFO | d2.py:1886 | Testing pattern: CGATCG
+2026-07-21 13:17:48,360 | INFO | d2.py:1899 |   Progress: 10/30
+2026-07-21 13:17:49,169 | INFO | d2.py:1899 |   Progress: 20/30
+2026-07-21 13:17:49,951 | INFO | d2.py:1899 |   Progress: 30/30
+2026-07-21 13:17:49,953 | INFO | d2.py:1929 |   Standard: 1.6052 ms | Adaptive: 0.4676 ms | Speedup: 3.43x | t-test p=0.000866 | ANOVA p=0.000001
+2026-07-21 13:17:49,953 | INFO | d2.py:1886 | Testing pattern: CGTACGT
+2026-07-21 13:17:51,107 | INFO | d2.py:1899 |   Progress: 10/30
+2026-07-21 13:17:52,053 | INFO | d2.py:1899 |   Progress: 20/30
+2026-07-21 13:17:52,985 | INFO | d2.py:1899 |   Progress: 30/30
+2026-07-21 13:17:52,986 | INFO | d2.py:1929 |   Standard: 16.4707 ms | Adaptive: 0.3369 ms | Speedup: 48.89x | t-test p=0.000000 | ANOVA p=0.000000
+2026-07-21 13:17:52,987 | INFO | d2.py:1886 | Testing pattern: CCGG
+2026-07-21 13:17:53,934 | INFO | d2.py:1899 |   Progress: 10/30
+2026-07-21 13:17:54,731 | INFO | d2.py:1899 |   Progress: 20/30
+2026-07-21 13:17:55,525 | INFO | d2.py:1899 |   Progress: 30/30
+2026-07-21 13:17:55,527 | INFO | d2.py:1929 |   Standard: 0.5302 ms | Adaptive: 0.1215 ms | Speedup: 4.36x | t-test p=0.000000 | ANOVA p=0.000000
+2026-07-21 13:17:55,527 | INFO | d2.py:1886 | Testing pattern: CGCG
+2026-07-21 13:17:56,440 | INFO | d2.py:1899 |   Progress: 10/30
+2026-07-21 13:17:57,210 | INFO | d2.py:1899 |   Progress: 20/30
+2026-07-21 13:17:57,979 | INFO | d2.py:1899 |   Progress: 30/30
+2026-07-21 13:17:57,980 | INFO | d2.py:1929 |   Standard: 0.0940 ms | Adaptive: 0.1161 ms | Speedup: 0.81x | t-test p=0.289875 | ANOVA p=0.362484
+2026-07-21 13:17:57,981 | INFO | d2.py:1886 | Testing pattern: ACGT
+2026-07-21 13:17:58,891 | INFO | d2.py:1899 |   Progress: 10/30
+2026-07-21 13:17:59,659 | INFO | d2.py:1899 |   Progress: 20/30
+2026-07-21 13:18:00,427 | INFO | d2.py:1899 |   Progress: 30/30
+2026-07-21 13:18:00,429 | INFO | d2.py:1929 |   Standard: 0.0190 ms | Adaptive: 0.0925 ms | Speedup: 0.21x | t-test p=0.000000 | ANOVA p=0.000000
+2026-07-21 13:18:00,429 | INFO | d2.py:1886 | Testing pattern: AATT
+2026-07-21 13:18:01,348 | INFO | d2.py:1899 |   Progress: 10/30
+2026-07-21 13:18:02,119 | INFO | d2.py:1899 |   Progress: 20/30
+2026-07-21 13:18:02,883 | INFO | d2.py:1899 |   Progress: 30/30
+2026-07-21 13:18:02,885 | INFO | d2.py:1929 |   Standard: 0.0389 ms | Adaptive: 0.0498 ms | Speedup: 0.78x | t-test p=0.065108 | ANOVA p=0.000000
+2026-07-21 13:18:02,885 | INFO | d2.py:1886 | Testing pattern: AGATAGAT
+2026-07-21 13:18:03,861 | INFO | d2.py:1899 |   Progress: 10/30
+2026-07-21 13:18:04,668 | INFO | d2.py:1899 |   Progress: 20/30
+2026-07-21 13:18:05,484 | INFO | d2.py:1899 |   Progress: 30/30
+2026-07-21 13:18:05,486 | INFO | d2.py:1929 |   Standard: 3.3918 ms | Adaptive: 0.5867 ms | Speedup: 5.78x | t-test p=0.000001 | ANOVA p=0.000000
+2026-07-21 13:18:05,486 | INFO | d2.py:1886 | Testing pattern: CGATCGAT
+2026-07-21 13:18:06,610 | INFO | d2.py:1899 |   Progress: 10/30
+2026-07-21 13:18:07,709 | INFO | d2.py:1899 |   Progress: 20/30
+2026-07-21 13:18:08,898 | INFO | d2.py:1899 |   Progress: 30/30
+2026-07-21 13:18:08,900 | INFO | d2.py:1929 |   Standard: 31.2310 ms | Adaptive: 0.1220 ms | Speedup: 255.98x | t-test p=0.000000 | ANOVA p=0.000000
+2026-07-21 13:18:08,901 | INFO | d2.py:1886 | Testing pattern: CGTACGTA
+2026-07-21 13:18:10,330 | INFO | d2.py:1899 |   Progress: 10/30
+2026-07-21 13:18:11,648 | INFO | d2.py:1899 |   Progress: 20/30
+2026-07-21 13:18:12,965 | INFO | d2.py:1899 |   Progress: 30/30
+2026-07-21 13:18:12,967 | INFO | d2.py:1929 |   Standard: 51.1287 ms | Adaptive: 0.6493 ms | Speedup: 78.74x | t-test p=0.000001 | ANOVA p=0.000000
+2026-07-21 13:18:12,967 | INFO | d2.py:1886 | Testing pattern: AGATAGATAGAT
+2026-07-21 13:18:14,964 | INFO | d2.py:1899 |   Progress: 10/30
+2026-07-21 13:18:16,775 | INFO | d2.py:1899 |   Progress: 20/30
+2026-07-21 13:18:18,789 | INFO | d2.py:1899 |   Progress: 30/30
+2026-07-21 13:18:18,790 | INFO | d2.py:1929 |   Standard: 109.1524 ms | Adaptive: 0.6128 ms | Speedup: 178.13x | t-test p=0.000000 | ANOVA p=0.000000
+2026-07-21 13:18:18,791 | INFO | d2.py:1886 | Testing pattern: CGATCGATCGAT
+2026-07-21 13:18:21,383 | INFO | d2.py:1899 |   Progress: 10/30
+2026-07-21 13:18:23,115 | INFO | d2.py:1899 |   Progress: 20/30
+2026-07-21 13:18:25,966 | INFO | d2.py:1899 |   Progress: 30/30
+2026-07-21 13:18:25,967 | INFO | d2.py:1929 |   Standard: 154.6394 ms | Adaptive: 0.6050 ms | Speedup: 255.61x | t-test p=0.000008 | ANOVA p=0.000000
+2026-07-21 13:18:25,968 | INFO | d2.py:1886 | Testing pattern: CGTACGTACGTA
+2026-07-21 13:18:35,883 | INFO | d2.py:1899 |   Progress: 10/30
+2026-07-21 13:18:47,073 | INFO | d2.py:1899 |   Progress: 20/30
+2026-07-21 13:18:56,085 | INFO | d2.py:1899 |   Progress: 30/30
+2026-07-21 13:18:56,089 | INFO | d2.py:1929 |   Standard: 879.2213 ms | Adaptive: 0.8735 ms | Speedup: 1006.55x | t-test p=0.000000 | ANOVA p=0.000000
+2026-07-21 13:18:56,089 | INFO | d2.py:1886 | Testing pattern: GCGC
+2026-07-21 13:18:57,585 | INFO | d2.py:1899 |   Progress: 10/30
+2026-07-21 13:18:58,825 | INFO | d2.py:1899 |   Progress: 20/30
+2026-07-21 13:19:00,072 | INFO | d2.py:1899 |   Progress: 30/30
+2026-07-21 13:19:00,076 | INFO | d2.py:1929 |   Standard: 0.4280 ms | Adaptive: 0.1676 ms | Speedup: 2.55x | t-test p=0.000000 | ANOVA p=0.000000
+2026-07-21 13:19:00,076 | INFO | d2.py:1886 | Testing pattern: TACGT
+2026-07-21 13:19:01,564 | INFO | d2.py:1899 |   Progress: 10/30
+2026-07-21 13:19:02,819 | INFO | d2.py:1899 |   Progress: 20/30
+2026-07-21 13:19:04,052 | INFO | d2.py:1899 |   Progress: 30/30
+2026-07-21 13:19:04,055 | INFO | d2.py:1929 |   Standard: 0.1725 ms | Adaptive: 0.2892 ms | Speedup: 0.60x | t-test p=0.005833 | ANOVA p=0.003639
+2026-07-21 13:19:04,056 | INFO | d2.py:1886 | Testing pattern: TTAA
+2026-07-21 13:19:05,520 | INFO | d2.py:1899 |   Progress: 10/30
+2026-07-21 13:19:06,766 | INFO | d2.py:1899 |   Progress: 20/30
+2026-07-21 13:19:08,011 | INFO | d2.py:1899 |   Progress: 30/30
+2026-07-21 13:19:08,014 | INFO | d2.py:1929 |   Standard: 0.1286 ms | Adaptive: 0.1174 ms | Speedup: 1.10x | t-test p=0.165421 | ANOVA p=0.000001
+2026-07-21 13:19:08,014 | INFO | d2.py:1886 | Testing pattern: GATC
+2026-07-21 13:19:09,390 | INFO | d2.py:1899 |   Progress: 10/30
+2026-07-21 13:19:10,621 | INFO | d2.py:1899 |   Progress: 20/30
+2026-07-21 13:19:11,850 | INFO | d2.py:1899 |   Progress: 30/30
+2026-07-21 13:19:11,852 | INFO | d2.py:1929 |   Standard: 0.0320 ms | Adaptive: 0.0813 ms | Speedup: 0.39x | t-test p=0.000000 | ANOVA p=0.000000
+2026-07-21 13:19:11,853 | INFO | d2.py:1886 | Testing pattern: CTAG
+2026-07-21 13:19:13,327 | INFO | d2.py:1899 |   Progress: 10/30
+2026-07-21 13:19:14,562 | INFO | d2.py:1899 |   Progress: 20/30
+2026-07-21 13:19:15,796 | INFO | d2.py:1899 |   Progress: 30/30
+2026-07-21 13:19:15,800 | INFO | d2.py:1929 |   Standard: 0.0993 ms | Adaptive: 0.1734 ms | Speedup: 0.57x | t-test p=0.000000 | ANOVA p=0.000000
+2026-07-21 13:19:15,800 | INFO | d2.py:1886 | Testing pattern: AATG
+2026-07-21 13:19:17,312 | INFO | d2.py:1899 |   Progress: 10/30
+2026-07-21 13:19:18,544 | INFO | d2.py:1899 |   Progress: 20/30
+2026-07-21 13:19:19,801 | INFO | d2.py:1899 |   Progress: 30/30
+2026-07-21 13:19:19,804 | INFO | d2.py:1929 |   Standard: 0.3187 ms | Adaptive: 0.1681 ms | Speedup: 1.90x | t-test p=0.000000 | ANOVA p=0.000000

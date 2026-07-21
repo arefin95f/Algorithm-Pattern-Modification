@@ -1,0 +1,19 @@
+Metric,Value
+gc_content_percent,52.12
+cpg_count,287371
+cpg_density_percent,7.2048
+methylation_rate_at_cpg,0.2995
+c_to_t_deamination_rate,0.4624
+total_bases,3988621
+checks_passed,6
+checks_total,6
+overall_valid,True
+interpretation,Biological signatures consistent with ancient DNA methylation/damage model.
+
+Check,Passed
+gc_content_plausible (25-65%),True
+cpg_sites_present,True
+methylation_at_cpg,True
+c_to_t_damage_present,True
+sequences_loaded,True
+sufficient_total_bases,True

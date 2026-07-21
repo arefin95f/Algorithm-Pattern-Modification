@@ -1,0 +1,71 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Python Debugger: Current File",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${file}",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "Python Debugger: Current File",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${file}",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "Python Debugger: Current File",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${file}",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "Python Debugger: Current File",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${file}",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "d1.py — quick (recommended)",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/code/d1.py",
+            "console": "integratedTerminal",
+            "cwd": "${workspaceFolder}",
+            "args": [
+                "code/adna.fasta",
+                "--quick"
+            ],
+            "justMyCode": true
+        },
+        {
+            "name": "d1.py — search only (fastest)",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/code/d1.py",
+            "console": "integratedTerminal",
+            "cwd": "${workspaceFolder}",
+            "args": [
+                "code/adna.fasta",
+                "--search-only"
+            ],
+            "justMyCode": true
+        },
+        {
+            "name": "d1.py — full experiment",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/code/d1.py",
+            "console": "integratedTerminal",
+            "cwd": "${workspaceFolder}",
+            "args": [
+                "code/adna.fasta"
+            ],
+            "justMyCode": true
+        }
+    ]
+}

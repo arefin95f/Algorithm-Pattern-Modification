@@ -1,0 +1,2201 @@
+{
+  "fasta": "C:\\Users\\Arsep95F\\Desktop\\aDNA\\code\\adna.fasta",
+  "summary": {
+    "total_sequences": 43831,
+    "total_bases": 3988621,
+    "min_length": 91,
+    "max_length": 91,
+    "avg_length": 91,
+    "std_length": 0.0,
+    "gc_content": 0.521236788353669,
+    "filters_applied": 97
+  },
+  "patterns": [
+    "AGAT",
+    "CGAT",
+    "CGATCG",
+    "CGTACGT",
+    "CCGG",
+    "CGCG",
+    "ACGT",
+    "AATT",
+    "AGATAGAT",
+    "CGATCGAT",
+    "CGTACGTA",
+    "AGATAGATAGAT",
+    "CGATCGATCGAT",
+    "CGTACGTACGTA",
+    "GCGC",
+    "TACGT",
+    "TTAA",
+    "GATC",
+    "CTAG",
+    "AATG"
+  ],
+  "iterations": 30,
+  "biological_validation": {
+    "gc_content_percent": 52.12,
+    "cpg_count": 287371,
+    "cpg_density_percent": 7.2048,
+    "methylation_rate_at_cpg": 0.2995,
+    "c_to_t_deamination_rate": 0.4624,
+    "total_bases": 3988621,
+    "checks": {
+      "gc_content_plausible (25-65%)": true,
+      "cpg_sites_present": true,
+      "methylation_at_cpg": true,
+      "c_to_t_damage_present": true,
+      "sequences_loaded": true,
+      "sufficient_total_bases": true
+    },
+    "checks_passed": 6,
+    "checks_total": 6,
+    "overall_valid": true,
+    "interpretation": "Biological signatures consistent with ancient DNA methylation/damage model."
+  },
+  "blast_comparison": {
+    "AGAT": {
+      "blast": {
+        "found": true,
+        "position": 51,
+        "score": 8,
+        "identity": 1.0,
+        "matches": 4,
+        "total_hits": 1
+      },
+      "exact_match": {
+        "found": true,
+        "position": 51,
+        "methylation_status": "No CpG",
+        "time_ms": 0.0046
+      },
+      "adaptive": {
+        "found": true,
+        "position": 142276,
+        "score": 0.95
+      },
+      "exact_agrees_with_blast": true,
+      "adaptive_agrees_with_blast": false
+    },
+    "CGAT": {
+      "blast": {
+        "found": true,
+        "position": 19,
+        "score": 8,
+        "identity": 1.0,
+        "matches": 4,
+        "total_hits": 1
+      },
+      "exact_match": {
+        "found": true,
+        "position": 19,
+        "methylation_status": "METHYLATED (1/1)",
+        "time_ms": 0.0035
+      },
+      "adaptive": {
+        "found": true,
+        "position": 534664,
+        "score": 0.95
+      },
+      "exact_agrees_with_blast": true,
+      "adaptive_agrees_with_blast": false
+    },
+    "CGATCG": {
+      "blast": {
+        "found": true,
+        "position": 6381,
+        "score": 12,
+        "identity": 1.0,
+        "matches": 6,
+        "total_hits": 1
+      },
+      "exact_match": {
+        "found": true,
+        "position": 6381,
+        "methylation_status": "PARTIAL (1/2)",
+        "time_ms": 0.3383
+      },
+      "adaptive": {
+        "found": true,
+        "position": 249321,
+        "score": 0.9667
+      },
+      "exact_agrees_with_blast": true,
+      "adaptive_agrees_with_blast": false
+    },
+    "CGTACGT": {
+      "blast": {
+        "found": true,
+        "position": 13923,
+        "score": 14,
+        "identity": 1.0,
+        "matches": 7,
+        "total_hits": 1
+      },
+      "exact_match": {
+        "found": true,
+        "position": 13923,
+        "methylation_status": "PARTIAL (1/2)",
+        "time_ms": 0.7628
+      },
+      "adaptive": {
+        "found": true,
+        "position": 1839006,
+        "score": 0.9714
+      },
+      "exact_agrees_with_blast": true,
+      "adaptive_agrees_with_blast": false
+    },
+    "CCGG": {
+      "blast": {
+        "found": true,
+        "position": 634,
+        "score": 8,
+        "identity": 1.0,
+        "matches": 4,
+        "total_hits": 1
+      },
+      "exact_match": {
+        "found": true,
+        "position": 634,
+        "methylation_status": "UNMETHYLATED (0/1)",
+        "time_ms": 0.0339
+      },
+      "adaptive": {
+        "found": true,
+        "position": 1065541,
+        "score": 0.95
+      },
+      "exact_agrees_with_blast": true,
+      "adaptive_agrees_with_blast": false
+    },
+    "CGCG": {
+      "blast": {
+        "found": true,
+        "position": 1381,
+        "score": 8,
+        "identity": 1.0,
+        "matches": 4,
+        "total_hits": 1
+      },
+      "exact_match": {
+        "found": true,
+        "position": 1381,
+        "methylation_status": "METHYLATED (2/2)",
+        "time_ms": 0.0752
+      },
+      "adaptive": {
+        "found": true,
+        "position": 530806,
+        "score": 1.025
+      },
+      "exact_agrees_with_blast": true,
+      "adaptive_agrees_with_blast": false
+    },
+    "ACGT": {
+      "blast": {
+        "found": true,
+        "position": 66,
+        "score": 8,
+        "identity": 1.0,
+        "matches": 4,
+        "total_hits": 1
+      },
+      "exact_match": {
+        "found": true,
+        "position": 66,
+        "methylation_status": "METHYLATED (1/1)",
+        "time_ms": 0.0047
+      },
+      "adaptive": {
+        "found": true,
+        "position": 140497,
+        "score": 0.95
+      },
+      "exact_agrees_with_blast": true,
+      "adaptive_agrees_with_blast": false
+    },
+    "AATT": {
+      "blast": {
+        "found": true,
+        "position": 230,
+        "score": 8,
+        "identity": 1.0,
+        "matches": 4,
+        "total_hits": 1
+      },
+      "exact_match": {
+        "found": true,
+        "position": 230,
+        "methylation_status": "No CpG",
+        "time_ms": 0.0118
+      },
+      "adaptive": {
+        "found": true,
+        "position": 1531283,
+        "score": 0.95
+      },
+      "exact_agrees_with_blast": true,
+      "adaptive_agrees_with_blast": false
+    },
+    "AGATAGAT": {
+      "blast": {
+        "found": true,
+        "position": 24506,
+        "score": 16,
+        "identity": 1.0,
+        "matches": 8,
+        "total_hits": 1
+      },
+      "exact_match": {
+        "found": true,
+        "position": 24506,
+        "methylation_status": "No CpG",
+        "time_ms": 1.3436
+      },
+      "adaptive": {
+        "found": true,
+        "position": 498685,
+        "score": 0.85
+      },
+      "exact_agrees_with_blast": true,
+      "adaptive_agrees_with_blast": false
+    },
+    "CGATCGAT": {
+      "blast": {
+        "found": true,
+        "position": 88843,
+        "score": 16,
+        "identity": 1.0,
+        "matches": 8,
+        "total_hits": 1
+      },
+      "exact_match": {
+        "found": true,
+        "position": 88843,
+        "methylation_status": "PARTIAL (1/2)",
+        "time_ms": 4.711
+      },
+      "adaptive": {
+        "found": true,
+        "position": 569191,
+        "score": 0.975
+      },
+      "exact_agrees_with_blast": true,
+      "adaptive_agrees_with_blast": false
+    },
+    "CGTACGTA": {
+      "blast": {
+        "found": true,
+        "position": 192463,
+        "score": 16,
+        "identity": 1.0,
+        "matches": 8,
+        "total_hits": 1
+      },
+      "exact_match": {
+        "found": true,
+        "position": 192463,
+        "methylation_status": "UNMETHYLATED (0/2)",
+        "time_ms": 10.2744
+      },
+      "adaptive": {
+        "found": true,
+        "position": 1839006,
+        "score": 0.85
+      },
+      "exact_agrees_with_blast": true,
+      "adaptive_agrees_with_blast": false
+    },
+    "AGATAGATAGAT": {
+      "blast": {
+        "found": true,
+        "position": 470500,
+        "score": 24,
+        "identity": 1.0,
+        "matches": 12,
+        "total_hits": 1
+      },
+      "exact_match": {
+        "found": true,
+        "position": 470500,
+        "methylation_status": "No CpG",
+        "time_ms": 24.6325
+      },
+      "adaptive": {
+        "found": true,
+        "position": 1122307,
+        "score": 0.8167
+      },
+      "exact_agrees_with_blast": true,
+      "adaptive_agrees_with_blast": false
+    },
+    "CGATCGATCGAT": {
+      "blast": {
+        "found": true,
+        "position": 584142,
+        "score": 24,
+        "identity": 1.0,
+        "matches": 12,
+        "total_hits": 1
+      },
+      "exact_match": {
+        "found": true,
+        "position": 584142,
+        "methylation_status": "PARTIAL (2/3)",
+        "time_ms": 30.6984
+      },
+      "adaptive": {
+        "found": true,
+        "position": 607665,
+        "score": 0.9
+      },
+      "exact_agrees_with_blast": true,
+      "adaptive_agrees_with_blast": false
+    },
+    "CGTACGTACGTA": {
+      "blast": {
+        "found": false,
+        "identity": 0.0,
+        "matches": 0
+      },
+      "exact_match": {
+        "found": false,
+        "position": -1,
+        "methylation_status": "",
+        "time_ms": 211.5317
+      },
+      "adaptive": {
+        "found": true,
+        "position": 2005533,
+        "score": 0.85
+      },
+      "exact_agrees_with_blast": true,
+      "adaptive_agrees_with_blast": false
+    },
+    "GCGC": {
+      "blast": {
+        "found": true,
+        "position": 1291,
+        "score": 8,
+        "identity": 1.0,
+        "matches": 4,
+        "total_hits": 1
+      },
+      "exact_match": {
+        "found": true,
+        "position": 1291,
+        "methylation_status": "UNMETHYLATED (0/1)",
+        "time_ms": 0.0722
+      },
+      "adaptive": {
+        "found": true,
+        "position": 140551,
+        "score": 1.1
+      },
+      "exact_agrees_with_blast": true,
+      "adaptive_agrees_with_blast": false
+    },
+    "TACGT": {
+      "blast": {
+        "found": true,
+        "position": 65,
+        "score": 10,
+        "identity": 1.0,
+        "matches": 5,
+        "total_hits": 1
+      },
+      "exact_match": {
+        "found": true,
+        "position": 65,
+        "methylation_status": "METHYLATED (1/1)",
+        "time_ms": 0.0051
+      },
+      "adaptive": {
+        "found": true,
+        "position": 2089988,
+        "score": 0.96
+      },
+      "exact_agrees_with_blast": true,
+      "adaptive_agrees_with_blast": false
+    },
+    "TTAA": {
+      "blast": {
+        "found": true,
+        "position": 398,
+        "score": 8,
+        "identity": 1.0,
+        "matches": 4,
+        "total_hits": 1
+      },
+      "exact_match": {
+        "found": true,
+        "position": 398,
+        "methylation_status": "No CpG",
+        "time_ms": 0.0214
+      },
+      "adaptive": {
+        "found": true,
+        "position": 1064410,
+        "score": 0.95
+      },
+      "exact_agrees_with_blast": true,
+      "adaptive_agrees_with_blast": false
+    },
+    "GATC": {
+      "blast": {
+        "found": true,
+        "position": 10,
+        "score": 8,
+        "identity": 1.0,
+        "matches": 4,
+        "total_hits": 1
+      },
+      "exact_match": {
+        "found": true,
+        "position": 10,
+        "methylation_status": "No CpG",
+        "time_ms": 0.0015
+      },
+      "adaptive": {
+        "found": true,
+        "position": 1531288,
+        "score": 1.0
+      },
+      "exact_agrees_with_blast": true,
+      "adaptive_agrees_with_blast": false
+    },
+    "CTAG": {
+      "blast": {
+        "found": true,
+        "position": 332,
+        "score": 8,
+        "identity": 1.0,
+        "matches": 4,
+        "total_hits": 1
+      },
+      "exact_match": {
+        "found": true,
+        "position": 332,
+        "methylation_status": "No CpG",
+        "time_ms": 0.0185
+      },
+      "adaptive": {
+        "found": true,
+        "position": 1064370,
+        "score": 0.95
+      },
+      "exact_agrees_with_blast": true,
+      "adaptive_agrees_with_blast": false
+    },
+    "AATG": {
+      "blast": {
+        "found": true,
+        "position": 1019,
+        "score": 8,
+        "identity": 1.0,
+        "matches": 4,
+        "total_hits": 1
+      },
+      "exact_match": {
+        "found": true,
+        "position": 1019,
+        "methylation_status": "No CpG",
+        "time_ms": 0.0576
+      },
+      "adaptive": {
+        "found": true,
+        "position": 2041600,
+        "score": 1.0
+      },
+      "exact_agrees_with_blast": true,
+      "adaptive_agrees_with_blast": false
+    }
+  },
+  "statistical_results": {
+    "AGAT": {
+      "standard": {
+        "mean": 0.02192999997229587,
+        "stdev": 0.003593015081797961,
+        "min": 0.01939999947353499,
+        "max": 0.033599999369471334
+      },
+      "quantum": {
+        "mean": 0.12556333334335554,
+        "stdev": 0.0209227889515748,
+        "min": 0.10350000047765207,
+        "max": 0.2007000002777204
+      },
+      "adaptive": {
+        "mean": 0.07298666669157683,
+        "stdev": 0.0128966645018354,
+        "min": 0.06909999956405954,
+        "max": 0.14110000029177172
+      },
+      "speedup": 0.3004658380271906,
+      "t_test": {
+        "statistic": -20.888306674300043,
+        "pvalue": 1.1419275035199874e-28,
+        "significant": "True",
+        "cohens_d": 5.393337592002487,
+        "effect_size": "large",
+        "mean1": 0.02192999997229587,
+        "mean2": 0.07298666669157683,
+        "std1": 0.0035930150817979614,
+        "std2": 0.012896664501835402
+      },
+      "anova": {
+        "statistic": 391.6784482411304,
+        "pvalue": 3.1063592509841157e-44,
+        "significant": "True"
+      }
+    },
+    "CGAT": {
+      "standard": {
+        "mean": 0.021329999981389847,
+        "stdev": 0.006198339598488325,
+        "min": 0.015499999790336005,
+        "max": 0.040299999454873614
+      },
+      "quantum": {
+        "mean": 0.13465000007878794,
+        "stdev": 0.023561346936842895,
+        "min": 0.1142999999501626,
+        "max": 0.2258000004076166
+      },
+      "adaptive": {
+        "mean": 0.09175999994113226,
+        "stdev": 0.031043668978034428,
+        "min": 0.060599999414989725,
+        "max": 0.1816000003600493
+      },
+      "speedup": 0.23245422836828575,
+      "t_test": {
+        "statistic": -12.185870102084392,
+        "pvalue": 1.2421601774654773e-17,
+        "significant": "True",
+        "cohens_d": 3.146378130961315,
+        "effect_size": "large",
+        "mean1": 0.021329999981389847,
+        "mean2": 0.09175999994113226,
+        "std1": 0.006198339598488325,
+        "std2": 0.03104366897803443
+      },
+      "anova": {
+        "statistic": 189.19081043915796,
+        "pvalue": 2.086344763603056e-32,
+        "significant": "True"
+      }
+    },
+    "CGATCG": {
+      "standard": {
+        "mean": 1.6051733333066902,
+        "stdev": 1.758773947130334,
+        "min": 0.9024000000863452,
+        "max": 8.30599999972037
+      },
+      "quantum": {
+        "mean": 0.1656866666962742,
+        "stdev": 0.047112614292638945,
+        "min": 0.11790000007749768,
+        "max": 0.27439999939815607
+      },
+      "adaptive": {
+        "mean": 0.46761000000212033,
+        "stdev": 0.2297873024618593,
+        "min": 0.24649999977555126,
+        "max": 1.5942999998515006
+      },
+      "speedup": 3.432718148241936,
+      "t_test": {
+        "statistic": 3.5127786075274625,
+        "pvalue": 0.0008664177703684053,
+        "significant": "True",
+        "cohens_d": 0.9069955363911694,
+        "effect_size": "large",
+        "mean1": 1.6051733333066902,
+        "mean2": 0.46761000000212033,
+        "std1": 1.7587739471303339,
+        "std2": 0.22978730246185927
+      },
+      "anova": {
+        "statistic": 16.472325797817426,
+        "pvalue": 8.578648867928631e-07,
+        "significant": "True"
+      }
+    },
+    "CGTACGT": {
+      "standard": {
+        "mean": 16.47071666669338,
+        "stdev": 15.014974424998297,
+        "min": 2.0659000001614913,
+        "max": 74.09950000055687
+      },
+      "quantum": {
+        "mean": 0.2123066667384895,
+        "stdev": 0.041760152108283294,
+        "min": 0.14900000041961903,
+        "max": 0.3291000002718647
+      },
+      "adaptive": {
+        "mean": 0.33691333325502154,
+        "stdev": 0.0250113317491511,
+        "min": 0.3127999998469022,
+        "max": 0.41650000002846355
+      },
+      "speedup": 48.88710253038907,
+      "t_test": {
+        "statistic": 5.88534852870011,
+        "pvalue": 2.1047285502052418e-07,
+        "significant": "True",
+        "cohens_d": 1.519590455885457,
+        "effect_size": "large",
+        "mean1": 16.47071666669338,
+        "mean2": 0.33691333325502154,
+        "std1": 15.014974424998297,
+        "std2": 0.0250113317491511
+      },
+      "anova": {
+        "statistic": 34.90663886741171,
+        "pvalue": 7.41198054583806e-12,
+        "significant": "True"
+      }
+    },
+    "CCGG": {
+      "standard": {
+        "mean": 0.5302133334528966,
+        "stdev": 0.3556725902314528,
+        "min": 0.09480000062467298,
+        "max": 1.1622000001807464
+      },
+      "quantum": {
+        "mean": 0.1387866665936599,
+        "stdev": 0.03176490949409171,
+        "min": 0.09269999918615213,
+        "max": 0.256700000136334
+      },
+      "adaptive": {
+        "mean": 0.12146999997639796,
+        "stdev": 0.06961199435730007,
+        "min": 0.07379999988188501,
+        "max": 0.2696999999898253
+      },
+      "speedup": 4.364973520671103,
+      "t_test": {
+        "statistic": 6.17729326848627,
+        "pvalue": 6.940030725743224e-08,
+        "significant": "True",
+        "cohens_d": 1.5949702635657672,
+        "effect_size": "large",
+        "mean1": 0.5302133334528966,
+        "mean2": 0.12146999997639796,
+        "std1": 0.3556725902314528,
+        "std2": 0.06961199435730006
+      },
+      "anova": {
+        "statistic": 36.33171685006013,
+        "pvalue": 3.3857100694791653e-12,
+        "significant": "True"
+      }
+    },
+    "CGCG": {
+      "standard": {
+        "mean": 0.09398999997453454,
+        "stdev": 0.08755365005825223,
+        "min": 0.035799999750452116,
+        "max": 0.4482000003918074
+      },
+      "quantum": {
+        "mean": 0.11425666671129875,
+        "stdev": 0.018532742400844928,
+        "min": 0.0824999997348641,
+        "max": 0.17240000033780234
+      },
+      "adaptive": {
+        "mean": 0.11609000002863468,
+        "stdev": 0.07194737712725639,
+        "min": 0.06190000021888409,
+        "max": 0.3446000000622007
+      },
+      "speedup": 0.8096304587074773,
+      "t_test": {
+        "statistic": -1.06815786163988,
+        "pvalue": 0.2898750312263322,
+        "significant": "False",
+        "cohens_d": 0.27579717395011877,
+        "effect_size": "small",
+        "mean1": 0.09398999997453454,
+        "mean2": 0.11609000002863468,
+        "std1": 0.08755365005825222,
+        "std2": 0.07194737712725639
+      },
+      "anova": {
+        "statistic": 1.0267038318465243,
+        "pvalue": 0.3624840380959488,
+        "significant": "False"
+      }
+    },
+    "ACGT": {
+      "standard": {
+        "mean": 0.018956666584320676,
+        "stdev": 0.003934084818394871,
+        "min": 0.01049999991664663,
+        "max": 0.02500000027794158
+      },
+      "quantum": {
+        "mean": 0.07154333343351027,
+        "stdev": 0.008090125188291723,
+        "min": 0.062400000388151966,
+        "max": 0.09359999967273325
+      },
+      "adaptive": {
+        "mean": 0.09246333335492334,
+        "stdev": 0.029937699489952174,
+        "min": 0.06910000047355425,
+        "max": 0.2038000002357876
+      },
+      "speedup": 0.20501820447630772,
+      "t_test": {
+        "statistic": -13.333715003238192,
+        "pvalue": 2.591895699124722e-19,
+        "significant": "True",
+        "cohens_d": 3.4427504100411657,
+        "effect_size": "large",
+        "mean1": 0.018956666584320676,
+        "mean2": 0.09246333335492334,
+        "std1": 0.003934084818394871,
+        "std2": 0.029937699489952174
+      },
+      "anova": {
+        "statistic": 132.10646192163793,
+        "pvalue": 4.332825867319442e-27,
+        "significant": "True"
+      }
+    },
+    "AATT": {
+      "standard": {
+        "mean": 0.038933333204719624,
+        "stdev": 0.024861053013578185,
+        "min": 0.019499999325489625,
+        "max": 0.13170000056561548
+      },
+      "quantum": {
+        "mean": 0.11730999995052116,
+        "stdev": 0.019550824036897528,
+        "min": 0.0822000001790002,
+        "max": 0.16039999991335208
+      },
+      "adaptive": {
+        "mean": 0.0497933333159987,
+        "stdev": 0.019565309573510596,
+        "min": 0.040299999454873614,
+        "max": 0.15130000065255444
+      },
+      "speedup": 0.7818985115465299,
+      "t_test": {
+        "statistic": -1.8801863961534435,
+        "pvalue": 0.06510765548782821,
+        "significant": "False",
+        "cohens_d": 0.4854620400045352,
+        "effect_size": "small",
+        "mean1": 0.038933333204719624,
+        "mean2": 0.0497933333159987,
+        "std1": 0.024861053013578188,
+        "std2": 0.019565309573510596
+      },
+      "anova": {
+        "statistic": 117.33727560888713,
+        "pvalue": 1.9790687295344893e-25,
+        "significant": "True"
+      }
+    },
+    "AGATAGAT": {
+      "standard": {
+        "mean": 3.3918333332318675,
+        "stdev": 2.8268217099655994,
+        "min": 1.0493999998288928,
+        "max": 8.537199999409495
+      },
+      "quantum": {
+        "mean": 0.23802333331938522,
+        "stdev": 0.002364344806127395,
+        "min": 0.23300000066228677,
+        "max": 0.24219999977503903
+      },
+      "adaptive": {
+        "mean": 0.5867199999253595,
+        "stdev": 0.018188389656823917,
+        "min": 0.5477999993672711,
+        "max": 0.6173000001581386
+      },
+      "speedup": 5.781008545240259,
+      "t_test": {
+        "statistic": 5.4350511079045924,
+        "pvalue": 1.1388669669330469e-06,
+        "significant": "True",
+        "cohens_d": 1.403324161780044,
+        "effect_size": "large",
+        "mean1": 3.3918333332318675,
+        "mean2": 0.5867199999253595,
+        "std1": 2.8268217099655994,
+        "std2": 0.018188389656823917
+      },
+      "anova": {
+        "statistic": 33.66823296436476,
+        "pvalue": 1.481513132511346e-11,
+        "significant": "True"
+      }
+    },
+    "CGATCGAT": {
+      "standard": {
+        "mean": 31.23098666668132,
+        "stdev": 22.577079436629464,
+        "min": 12.938900000335707,
+        "max": 85.85020000009536
+      },
+      "quantum": {
+        "mean": 0.17133666660811286,
+        "stdev": 0.08544264260001282,
+        "min": 0.09589999990566866,
+        "max": 0.2830000003086752
+      },
+      "adaptive": {
+        "mean": 0.1220066667580492,
+        "stdev": 0.010047917386577834,
+        "min": 0.11130000075354474,
+        "max": 0.15170000006037299
+      },
+      "speedup": 255.97770594467048,
+      "t_test": {
+        "statistic": 7.54707376890949,
+        "pvalue": 3.5277219397156497e-10,
+        "significant": "True",
+        "cohens_d": 1.9486460679723532,
+        "effect_size": "large",
+        "mean1": 31.23098666668132,
+        "mean2": 0.1220066667580492,
+        "std1": 22.577079436629464,
+        "std2": 0.010047917386577832
+      },
+      "anova": {
+        "statistic": 56.86733151236385,
+        "pvalue": 1.6032980003464768e-16,
+        "significant": "True"
+      }
+    },
+    "CGTACGTA": {
+      "standard": {
+        "mean": 51.12865999999485,
+        "stdev": 51.24855869847424,
+        "min": 10.002899999562942,
+        "max": 201.6046999997343
+      },
+      "quantum": {
+        "mean": 0.2632633333026509,
+        "stdev": 0.023609838489765663,
+        "min": 0.23259999943547882,
+        "max": 0.316200000270328
+      },
+      "adaptive": {
+        "mean": 0.6493400000484447,
+        "stdev": 0.034251076900463286,
+        "min": 0.6003999997119536,
+        "max": 0.7939999995869584
+      },
+      "speedup": 78.73942772073235,
+      "t_test": {
+        "statistic": 5.395011445936879,
+        "pvalue": 1.3211873124624576e-06,
+        "significant": "True",
+        "cohens_d": 1.3929859655141288,
+        "effect_size": "large",
+        "mean1": 51.12865999999485,
+        "mean2": 0.6493400000484447,
+        "std1": 51.248558698474234,
+        "std2": 0.03425107690046329
+      },
+      "anova": {
+        "statistic": 29.330454913064106,
+        "pvalue": 1.8351272842667172e-10,
+        "significant": "True"
+      }
+    },
+    "AGATAGATAGAT": {
+      "standard": {
+        "mean": 109.152446666576,
+        "stdev": 25.456856289499143,
+        "min": 80.5659999996351,
+        "max": 150.54699999927834
+      },
+      "quantum": {
+        "mean": 0.34090333325972705,
+        "stdev": 0.05592113590475994,
+        "min": 0.3054999997402774,
+        "max": 0.5041000003984664
+      },
+      "adaptive": {
+        "mean": 0.6127633332956369,
+        "stdev": 0.12827927093389752,
+        "min": 0.5059000004621339,
+        "max": 1.0550999995757593
+      },
+      "speedup": 178.13149177761548,
+      "t_test": {
+        "statistic": 23.35279639424266,
+        "pvalue": 3.486353679864901e-31,
+        "significant": "True",
+        "cohens_d": 6.029666101484963,
+        "effect_size": "large",
+        "mean1": 109.152446666576,
+        "mean2": 0.6127633332956369,
+        "std1": 25.456856289499143,
+        "std2": 0.12827927093389754
+      },
+      "anova": {
+        "statistic": 546.7198318020702,
+        "pvalue": 5.434786201716949e-50,
+        "significant": "True"
+      }
+    },
+    "CGATCGATCGAT": {
+      "standard": {
+        "mean": 154.63943333346228,
+        "stdev": 171.93812420673657,
+        "min": 91.13130000059755,
+        "max": 668.3017000004838
+      },
+      "quantum": {
+        "mean": 0.32812666653020034,
+        "stdev": 0.0559242155951732,
+        "min": 0.25160000041069,
+        "max": 0.5099999998492422
+      },
+      "adaptive": {
+        "mean": 0.6049900000410465,
+        "stdev": 0.07158727647880746,
+        "min": 0.5306000002747169,
+        "max": 0.8664999995744438
+      },
+      "speedup": 255.60659403125757,
+      "t_test": {
+        "statistic": 4.906889168591652,
+        "pvalue": 7.862497567029625e-06,
+        "significant": "True",
+        "cohens_d": 1.2669533354427351,
+        "effect_size": "large",
+        "mean1": 154.63943333346228,
+        "mean2": 0.6049900000410465,
+        "std1": 171.9381242067366,
+        "std2": 0.07158727647880746
+      },
+      "anova": {
+        "statistic": 24.120913842133,
+        "pvalue": 4.631883510010095e-09,
+        "significant": "True"
+      }
+    },
+    "CGTACGTACGTA": {
+      "standard": {
+        "mean": 879.2212633333899,
+        "stdev": 314.64507333567263,
+        "min": 260.1101000000199,
+        "max": 1154.3623000006846
+      },
+      "quantum": {
+        "mean": 0.47473333333982737,
+        "stdev": 0.08327684345048424,
+        "min": 0.27969999973720405,
+        "max": 0.6394000001819222
+      },
+      "adaptive": {
+        "mean": 0.8734999999433057,
+        "stdev": 0.18805631028927733,
+        "min": 0.5135000001246226,
+        "max": 1.6102999998111045
+      },
+      "speedup": 1006.5498149862111,
+      "t_test": {
+        "statistic": 15.289951699686577,
+        "pvalue": 5.2166063405619255e-22,
+        "significant": "True",
+        "cohens_d": 3.947848553146793,
+        "effect_size": "large",
+        "mean1": 879.2212633333899,
+        "mean2": 0.8734999999433057,
+        "std1": 314.64507333567263,
+        "std2": 0.18805631028927733
+      },
+      "anova": {
+        "statistic": 233.88879123479924,
+        "pvalue": 9.998047067600804e-36,
+        "significant": "True"
+      }
+    },
+    "GCGC": {
+      "standard": {
+        "mean": 0.4279899999952856,
+        "stdev": 0.08260539072467023,
+        "min": 0.343500000781205,
+        "max": 0.6147000003693393
+      },
+      "quantum": {
+        "mean": 0.16353333342825258,
+        "stdev": 0.04714239849620713,
+        "min": 0.10569999994913815,
+        "max": 0.35479999951348873
+      },
+      "adaptive": {
+        "mean": 0.16758666667252933,
+        "stdev": 0.03349527739325427,
+        "min": 0.14209999972081278,
+        "max": 0.28280000060476596
+      },
+      "speedup": 2.5538427876938097,
+      "t_test": {
+        "statistic": 16.00089406029801,
+        "pvalue": 6.14290711244404e-23,
+        "significant": "True",
+        "cohens_d": 4.131413081330891,
+        "effect_size": "large",
+        "mean1": 0.4279899999952856,
+        "mean2": 0.16758666667252933,
+        "std1": 0.08260539072467023,
+        "std2": 0.033495277393254266
+      },
+      "anova": {
+        "statistic": 203.23139836810984,
+        "pvalue": 1.6312495364787695e-33,
+        "significant": "True"
+      }
+    },
+    "TACGT": {
+      "standard": {
+        "mean": 0.17254666663575335,
+        "stdev": 0.1632185940779406,
+        "min": 0.03279999964433955,
+        "max": 0.7337999995797873
+      },
+      "quantum": {
+        "mean": 0.23572333332898174,
+        "stdev": 0.03718076708226681,
+        "min": 0.15720000010333024,
+        "max": 0.30779999997321283
+      },
+      "adaptive": {
+        "mean": 0.2892066667603406,
+        "stdev": 0.15223571313735768,
+        "min": 0.12169999990874203,
+        "max": 0.6876999996165978
+      },
+      "speedup": 0.596620640072378,
+      "t_test": {
+        "statistic": -2.862846604440051,
+        "pvalue": 0.005833273227334044,
+        "significant": "True",
+        "cohens_d": 0.7391838147828516,
+        "effect_size": "medium",
+        "mean1": 0.17254666663575335,
+        "mean2": 0.2892066667603406,
+        "std1": 0.1632185940779406,
+        "std2": 0.15223571313735768
+      },
+      "anova": {
+        "statistic": 5.994709202905644,
+        "pvalue": 0.0036389482458731555,
+        "significant": "True"
+      }
+    },
+    "TTAA": {
+      "standard": {
+        "mean": 0.1286433332703988,
+        "stdev": 0.030869130780045582,
+        "min": 0.11439999980211724,
+        "max": 0.24230000053648837
+      },
+      "quantum": {
+        "mean": 0.1695800000258411,
+        "stdev": 0.0451208371701681,
+        "min": 0.1430000002073939,
+        "max": 0.38530000074388226
+      },
+      "adaptive": {
+        "mean": 0.11735333331065097,
+        "stdev": 0.03138203668688567,
+        "min": 0.08689999958733097,
+        "max": 0.1971000001503853
+      },
+      "speedup": 1.0962051919723628,
+      "t_test": {
+        "statistic": 1.4047767933013955,
+        "pvalue": 0.16542085807986612,
+        "significant": "False",
+        "cohens_d": 0.3627118083729976,
+        "effect_size": "small",
+        "mean1": 0.1286433332703988,
+        "mean2": 0.11735333331065097,
+        "std1": 0.030869130780045582,
+        "std2": 0.03138203668688567
+      },
+      "anova": {
+        "statistic": 17.10364856145552,
+        "pvalue": 5.439840122846193e-07,
+        "significant": "True"
+      }
+    },
+    "GATC": {
+      "standard": {
+        "mean": 0.03204333327933758,
+        "stdev": 0.014558104300544281,
+        "min": 0.015499999790336005,
+        "max": 0.07610000011482043
+      },
+      "quantum": {
+        "mean": 0.17685999988922654,
+        "stdev": 0.02879769624040798,
+        "min": 0.11940000058530131,
+        "max": 0.2342000007047318
+      },
+      "adaptive": {
+        "mean": 0.0813299998905374,
+        "stdev": 0.019154960659492796,
+        "min": 0.04969999918102985,
+        "max": 0.1733999997668434
+      },
+      "speedup": 0.3939915568973924,
+      "t_test": {
+        "statistic": -11.220357914701731,
+        "pvalue": 3.665599533515288e-16,
+        "significant": "True",
+        "cohens_d": 2.897083956141759,
+        "effect_size": "large",
+        "mean1": 0.03204333327933758,
+        "mean2": 0.0813299998905374,
+        "std1": 0.014558104300544281,
+        "std2": 0.019154960659492792
+      },
+      "anova": {
+        "statistic": 346.4847490082526,
+        "pvalue": 3.661938552709874e-42,
+        "significant": "True"
+      }
+    },
+    "CTAG": {
+      "standard": {
+        "mean": 0.09927666672714015,
+        "stdev": 0.06275340168499424,
+        "min": 0.03550000019458821,
+        "max": 0.2544999997553532
+      },
+      "quantum": {
+        "mean": 0.20305000001220228,
+        "stdev": 0.03137244302673931,
+        "min": 0.15669999993406236,
+        "max": 0.29830000039510196
+      },
+      "adaptive": {
+        "mean": 0.17342000001008273,
+        "stdev": 0.003487356552723266,
+        "min": 0.1664000001255772,
+        "max": 0.18350000027567148
+      },
+      "speedup": 0.5724637684313698,
+      "t_test": {
+        "statistic": -6.461388897981396,
+        "pvalue": 2.3384633304931166e-08,
+        "significant": "True",
+        "cohens_d": 1.6683234396834294,
+        "effect_size": "large",
+        "mean1": 0.09927666672714015,
+        "mean2": 0.17342000001008273,
+        "std1": 0.06275340168499424,
+        "std2": 0.003487356552723266
+      },
+      "anova": {
+        "statistic": 52.116186105340624,
+        "pvalue": 1.321800915141427e-15,
+        "significant": "True"
+      }
+    },
+    "AATG": {
+      "standard": {
+        "mean": 0.31867666672648437,
+        "stdev": 0.08658366367835635,
+        "min": 0.27150000005349284,
+        "max": 0.6633000002693734
+      },
+      "quantum": {
+        "mean": 0.1396266666840044,
+        "stdev": 0.02279084706548175,
+        "min": 0.11340000037307618,
+        "max": 0.1806999998734682
+      },
+      "adaptive": {
+        "mean": 0.16811666664580116,
+        "stdev": 0.020859614209893566,
+        "min": 0.12210000022605527,
+        "max": 0.20979999953851802
+      },
+      "speedup": 1.8955685541748966,
+      "t_test": {
+        "statistic": 9.259400497434122,
+        "pvalue": 4.963084202840581e-13,
+        "significant": "True",
+        "cohens_d": 2.3907669281618014,
+        "effect_size": "large",
+        "mean1": 0.31867666672648437,
+        "mean2": 0.16811666664580116,
+        "std1": 0.08658366367835633,
+        "std2": 0.02085961420989357
+      },
+      "anova": {
+        "statistic": 98.57485922098722,
+        "pvalue": 4.362977585540219e-23,
+        "significant": "True"
+      }
+    }
+  },
+  "benchmark": {
+    "standard": {
+      "sizes": [
+        500,
+        1000,
+        2000,
+        5000,
+        10000,
+        20000,
+        3988621
+      ],
+      "times": [
+        0.016933333427004982,
+        0.014233332876756322,
+        0.014199999895936344,
+        0.014566666626099808,
+        0.014700000368369123,
+        0.015133333363337442,
+        0.02296666662005009
+      ]
+    },
+    "quantum": {
+      "sizes": [
+        500,
+        1000,
+        2000,
+        5000,
+        10000,
+        20000,
+        3988621
+      ],
+      "times": [
+        0.06950000018453768,
+        0.08143333343468839,
+        0.08756666678285303,
+        0.09859999984958752,
+        0.07873333379393443,
+        0.11326666632764197,
+        0.1589666668830129
+      ]
+    },
+    "adaptive": {
+      "sizes": [
+        500,
+        1000,
+        2000,
+        5000,
+        10000,
+        20000,
+        3988621
+      ],
+      "times": [
+        0.04030000006120341,
+        0.03649999992679417,
+        0.037766666234044045,
+        0.036199999764600456,
+        0.03633333350686977,
+        0.03623333304858534,
+        0.10400000004059014
+      ]
+    }
+  },
+  "search_rows": [
+    {
+      "pattern": "AGAT",
+      "algorithm": "Standard D&C",
+      "found": true,
+      "position": 51,
+      "time_ms": 0.0249,
+      "score": 0,
+      "iterations": 17,
+      "comparisons": 62,
+      "methylation_status": ""
+    },
+    {
+      "pattern": "AGAT",
+      "algorithm": "Quantum D&C",
+      "found": true,
+      "position": 1631370,
+      "time_ms": 0.2356,
+      "score": 0.95,
+      "iterations": 12,
+      "comparisons": 84,
+      "methylation_status": ""
+    },
+    {
+      "pattern": "AGAT",
+      "algorithm": "Adaptive Quantum D&C",
+      "found": true,
+      "position": 142276,
+      "time_ms": 0.1064,
+      "score": 0.95,
+      "iterations": 5,
+      "comparisons": 24,
+      "methylation_status": "No CpG"
+    },
+    {
+      "pattern": "AGAT",
+      "algorithm": "Exact Match (BLAST-Compatible)",
+      "found": true,
+      "position": 51,
+      "time_ms": 0.0046,
+      "score": 1.0,
+      "iterations": 52,
+      "comparisons": 4,
+      "methylation_status": "No CpG"
+    },
+    {
+      "pattern": "CGAT",
+      "algorithm": "Standard D&C",
+      "found": true,
+      "position": 19,
+      "time_ms": 0.009,
+      "score": 0,
+      "iterations": 17,
+      "comparisons": 29,
+      "methylation_status": ""
+    },
+    {
+      "pattern": "CGAT",
+      "algorithm": "Quantum D&C",
+      "found": true,
+      "position": 1469001,
+      "time_ms": 0.1113,
+      "score": 1.0,
+      "iterations": 14,
+      "comparisons": 84,
+      "methylation_status": ""
+    },
+    {
+      "pattern": "CGAT",
+      "algorithm": "Adaptive Quantum D&C",
+      "found": true,
+      "position": 534664,
+      "time_ms": 0.0945,
+      "score": 0.95,
+      "iterations": 8,
+      "comparisons": 44,
+      "methylation_status": "UNMETHYLATED (0/1)"
+    },
+    {
+      "pattern": "CGAT",
+      "algorithm": "Exact Match (BLAST-Compatible)",
+      "found": true,
+      "position": 19,
+      "time_ms": 0.0035,
+      "score": 1.0,
+      "iterations": 20,
+      "comparisons": 4,
+      "methylation_status": "METHYLATED (1/1)"
+    },
+    {
+      "pattern": "CGATCG",
+      "algorithm": "Standard D&C",
+      "found": true,
+      "position": 6381,
+      "time_ms": 0.9435,
+      "score": 0,
+      "iterations": 222,
+      "comparisons": 8322,
+      "methylation_status": ""
+    },
+    {
+      "pattern": "CGATCG",
+      "algorithm": "Quantum D&C",
+      "found": true,
+      "position": 3110334,
+      "time_ms": 0.1618,
+      "score": 0.9667,
+      "iterations": 13,
+      "comparisons": 66,
+      "methylation_status": ""
+    },
+    {
+      "pattern": "CGATCG",
+      "algorithm": "Adaptive Quantum D&C",
+      "found": true,
+      "position": 249321,
+      "time_ms": 0.4701,
+      "score": 0.9667,
+      "iterations": 31,
+      "comparisons": 422,
+      "methylation_status": "UNMETHYLATED (0/2)"
+    },
+    {
+      "pattern": "CGATCG",
+      "algorithm": "Exact Match (BLAST-Compatible)",
+      "found": true,
+      "position": 6381,
+      "time_ms": 0.3383,
+      "score": 1.0,
+      "iterations": 6382,
+      "comparisons": 6,
+      "methylation_status": "PARTIAL (1/2)"
+    },
+    {
+      "pattern": "CGTACGT",
+      "algorithm": "Standard D&C",
+      "found": true,
+      "position": 13923,
+      "time_ms": 2.0654,
+      "score": 0,
+      "iterations": 469,
+      "comparisons": 18473,
+      "methylation_status": ""
+    },
+    {
+      "pattern": "CGTACGT",
+      "algorithm": "Quantum D&C",
+      "found": true,
+      "position": 2249317,
+      "time_ms": 0.2042,
+      "score": 0.8,
+      "iterations": 11,
+      "comparisons": 784,
+      "methylation_status": ""
+    },
+    {
+      "pattern": "CGTACGT",
+      "algorithm": "Adaptive Quantum D&C",
+      "found": true,
+      "position": 1839006,
+      "time_ms": 0.3202,
+      "score": 0.9714,
+      "iterations": 21,
+      "comparisons": 237,
+      "methylation_status": "UNMETHYLATED (0/2)"
+    },
+    {
+      "pattern": "CGTACGT",
+      "algorithm": "Exact Match (BLAST-Compatible)",
+      "found": true,
+      "position": 13923,
+      "time_ms": 0.7628,
+      "score": 1.0,
+      "iterations": 13924,
+      "comparisons": 7,
+      "methylation_status": "PARTIAL (1/2)"
+    },
+    {
+      "pattern": "CCGG",
+      "algorithm": "Standard D&C",
+      "found": true,
+      "position": 634,
+      "time_ms": 0.0913,
+      "score": 0,
+      "iterations": 35,
+      "comparisons": 796,
+      "methylation_status": ""
+    },
+    {
+      "pattern": "CCGG",
+      "algorithm": "Quantum D&C",
+      "found": true,
+      "position": 347663,
+      "time_ms": 0.1204,
+      "score": 0.95,
+      "iterations": 13,
+      "comparisons": 164,
+      "methylation_status": ""
+    },
+    {
+      "pattern": "CCGG",
+      "algorithm": "Adaptive Quantum D&C",
+      "found": true,
+      "position": 1065541,
+      "time_ms": 0.0667,
+      "score": 0.95,
+      "iterations": 5,
+      "comparisons": 20,
+      "methylation_status": "UNMETHYLATED (0/1)"
+    },
+    {
+      "pattern": "CCGG",
+      "algorithm": "Exact Match (BLAST-Compatible)",
+      "found": true,
+      "position": 634,
+      "time_ms": 0.0339,
+      "score": 1.0,
+      "iterations": 635,
+      "comparisons": 4,
+      "methylation_status": "UNMETHYLATED (0/1)"
+    },
+    {
+      "pattern": "CGCG",
+      "algorithm": "Standard D&C",
+      "found": true,
+      "position": 1381,
+      "time_ms": 0.1982,
+      "score": 0,
+      "iterations": 58,
+      "comparisons": 1759,
+      "methylation_status": ""
+    },
+    {
+      "pattern": "CGCG",
+      "algorithm": "Quantum D&C",
+      "found": true,
+      "position": 3014867,
+      "time_ms": 0.0879,
+      "score": 0.95,
+      "iterations": 10,
+      "comparisons": 148,
+      "methylation_status": ""
+    },
+    {
+      "pattern": "CGCG",
+      "algorithm": "Adaptive Quantum D&C",
+      "found": true,
+      "position": 530806,
+      "time_ms": 0.0995,
+      "score": 1.025,
+      "iterations": 8,
+      "comparisons": 62,
+      "methylation_status": "PARTIAL (1/2)"
+    },
+    {
+      "pattern": "CGCG",
+      "algorithm": "Exact Match (BLAST-Compatible)",
+      "found": true,
+      "position": 1381,
+      "time_ms": 0.0752,
+      "score": 1.0,
+      "iterations": 1382,
+      "comparisons": 4,
+      "methylation_status": "METHYLATED (2/2)"
+    },
+    {
+      "pattern": "ACGT",
+      "algorithm": "Standard D&C",
+      "found": true,
+      "position": 66,
+      "time_ms": 0.0122,
+      "score": 0,
+      "iterations": 17,
+      "comparisons": 84,
+      "methylation_status": ""
+    },
+    {
+      "pattern": "ACGT",
+      "algorithm": "Quantum D&C",
+      "found": true,
+      "position": 0,
+      "time_ms": 0.0594,
+      "score": 0.95,
+      "iterations": 9,
+      "comparisons": 4,
+      "methylation_status": ""
+    },
+    {
+      "pattern": "ACGT",
+      "algorithm": "Adaptive Quantum D&C",
+      "found": true,
+      "position": 140497,
+      "time_ms": 0.0749,
+      "score": 0.95,
+      "iterations": 6,
+      "comparisons": 28,
+      "methylation_status": "UNMETHYLATED (0/1)"
+    },
+    {
+      "pattern": "ACGT",
+      "algorithm": "Exact Match (BLAST-Compatible)",
+      "found": true,
+      "position": 66,
+      "time_ms": 0.0047,
+      "score": 1.0,
+      "iterations": 67,
+      "comparisons": 4,
+      "methylation_status": "METHYLATED (1/1)"
+    },
+    {
+      "pattern": "AATT",
+      "algorithm": "Standard D&C",
+      "found": true,
+      "position": 230,
+      "time_ms": 0.0343,
+      "score": 0,
+      "iterations": 21,
+      "comparisons": 317,
+      "methylation_status": ""
+    },
+    {
+      "pattern": "AATT",
+      "algorithm": "Quantum D&C",
+      "found": true,
+      "position": 3342605,
+      "time_ms": 0.1023,
+      "score": 1.0,
+      "iterations": 14,
+      "comparisons": 60,
+      "methylation_status": ""
+    },
+    {
+      "pattern": "AATT",
+      "algorithm": "Adaptive Quantum D&C",
+      "found": true,
+      "position": 1531283,
+      "time_ms": 0.0371,
+      "score": 0.95,
+      "iterations": 5,
+      "comparisons": 2,
+      "methylation_status": "No CpG"
+    },
+    {
+      "pattern": "AATT",
+      "algorithm": "Exact Match (BLAST-Compatible)",
+      "found": true,
+      "position": 230,
+      "time_ms": 0.0118,
+      "score": 1.0,
+      "iterations": 231,
+      "comparisons": 4,
+      "methylation_status": "No CpG"
+    },
+    {
+      "pattern": "AGATAGAT",
+      "algorithm": "Standard D&C",
+      "found": true,
+      "position": 24506,
+      "time_ms": 4.5021,
+      "score": 0,
+      "iterations": 817,
+      "comparisons": 38796,
+      "methylation_status": ""
+    },
+    {
+      "pattern": "AGATAGAT",
+      "algorithm": "Quantum D&C",
+      "found": true,
+      "position": 2056631,
+      "time_ms": 0.2954,
+      "score": 0.875,
+      "iterations": 10,
+      "comparisons": 1056,
+      "methylation_status": ""
+    },
+    {
+      "pattern": "AGATAGAT",
+      "algorithm": "Adaptive Quantum D&C",
+      "found": true,
+      "position": 498685,
+      "time_ms": 0.6499,
+      "score": 0.85,
+      "iterations": 31,
+      "comparisons": 411,
+      "methylation_status": "No CpG"
+    },
+    {
+      "pattern": "AGATAGAT",
+      "algorithm": "Exact Match (BLAST-Compatible)",
+      "found": true,
+      "position": 24506,
+      "time_ms": 1.3436,
+      "score": 1.0,
+      "iterations": 24507,
+      "comparisons": 8,
+      "methylation_status": "No CpG"
+    },
+    {
+      "pattern": "CGATCGAT",
+      "algorithm": "Standard D&C",
+      "found": true,
+      "position": 88843,
+      "time_ms": 14.7502,
+      "score": 0,
+      "iterations": 2928,
+      "comparisons": 118452,
+      "methylation_status": ""
+    },
+    {
+      "pattern": "CGATCGAT",
+      "algorithm": "Quantum D&C",
+      "found": true,
+      "position": 420677,
+      "time_ms": 0.1006,
+      "score": 0.95,
+      "iterations": 9,
+      "comparisons": 8,
+      "methylation_status": ""
+    },
+    {
+      "pattern": "CGATCGAT",
+      "algorithm": "Adaptive Quantum D&C",
+      "found": true,
+      "position": 569191,
+      "time_ms": 0.1251,
+      "score": 0.975,
+      "iterations": 6,
+      "comparisons": 42,
+      "methylation_status": "UNMETHYLATED (0/2)"
+    },
+    {
+      "pattern": "CGATCGAT",
+      "algorithm": "Exact Match (BLAST-Compatible)",
+      "found": true,
+      "position": 88843,
+      "time_ms": 4.711,
+      "score": 1.0,
+      "iterations": 88844,
+      "comparisons": 8,
+      "methylation_status": "PARTIAL (1/2)"
+    },
+    {
+      "pattern": "CGTACGTA",
+      "algorithm": "Standard D&C",
+      "found": true,
+      "position": 192463,
+      "time_ms": 29.3223,
+      "score": 0,
+      "iterations": 6333,
+      "comparisons": 259091,
+      "methylation_status": ""
+    },
+    {
+      "pattern": "CGTACGTA",
+      "algorithm": "Quantum D&C",
+      "found": true,
+      "position": 2418013,
+      "time_ms": 0.2929,
+      "score": 0.85,
+      "iterations": 14,
+      "comparisons": 1200,
+      "methylation_status": ""
+    },
+    {
+      "pattern": "CGTACGTA",
+      "algorithm": "Adaptive Quantum D&C",
+      "found": true,
+      "position": 1839006,
+      "time_ms": 0.6392,
+      "score": 0.85,
+      "iterations": 31,
+      "comparisons": 422,
+      "methylation_status": "UNMETHYLATED (0/2)"
+    },
+    {
+      "pattern": "CGTACGTA",
+      "algorithm": "Exact Match (BLAST-Compatible)",
+      "found": true,
+      "position": 192463,
+      "time_ms": 10.2744,
+      "score": 1.0,
+      "iterations": 192464,
+      "comparisons": 8,
+      "methylation_status": "UNMETHYLATED (0/2)"
+    },
+    {
+      "pattern": "AGATAGATAGAT",
+      "algorithm": "Standard D&C",
+      "found": true,
+      "position": 470500,
+      "time_ms": 82.5641,
+      "score": 0,
+      "iterations": 15468,
+      "comparisons": 785861,
+      "methylation_status": ""
+    },
+    {
+      "pattern": "AGATAGATAGAT",
+      "algorithm": "Quantum D&C",
+      "found": true,
+      "position": 2000004,
+      "time_ms": 0.3201,
+      "score": 0.7833,
+      "iterations": 11,
+      "comparisons": 1452,
+      "methylation_status": ""
+    },
+    {
+      "pattern": "AGATAGATAGAT",
+      "algorithm": "Adaptive Quantum D&C",
+      "found": true,
+      "position": 1122307,
+      "time_ms": 0.603,
+      "score": 0.8167,
+      "iterations": 23,
+      "comparisons": 308,
+      "methylation_status": "No CpG"
+    },
+    {
+      "pattern": "AGATAGATAGAT",
+      "algorithm": "Exact Match (BLAST-Compatible)",
+      "found": true,
+      "position": 470500,
+      "time_ms": 24.6325,
+      "score": 1.0,
+      "iterations": 470501,
+      "comparisons": 12,
+      "methylation_status": "No CpG"
+    },
+    {
+      "pattern": "CGATCGATCGAT",
+      "algorithm": "Standard D&C",
+      "found": true,
+      "position": 584142,
+      "time_ms": 94.6379,
+      "score": 0,
+      "iterations": 19201,
+      "comparisons": 826064,
+      "methylation_status": ""
+    },
+    {
+      "pattern": "CGATCGATCGAT",
+      "algorithm": "Quantum D&C",
+      "found": true,
+      "position": 3008401,
+      "time_ms": 0.3238,
+      "score": 0.7167,
+      "iterations": 13,
+      "comparisons": 1008,
+      "methylation_status": ""
+    },
+    {
+      "pattern": "CGATCGATCGAT",
+      "algorithm": "Adaptive Quantum D&C",
+      "found": true,
+      "position": 607665,
+      "time_ms": 0.5322,
+      "score": 0.9,
+      "iterations": 23,
+      "comparisons": 296,
+      "methylation_status": "PARTIAL (1/3)"
+    },
+    {
+      "pattern": "CGATCGATCGAT",
+      "algorithm": "Exact Match (BLAST-Compatible)",
+      "found": true,
+      "position": 584142,
+      "time_ms": 30.6984,
+      "score": 1.0,
+      "iterations": 584143,
+      "comparisons": 12,
+      "methylation_status": "PARTIAL (2/3)"
+    },
+    {
+      "pattern": "CGTACGTACGTA",
+      "algorithm": "Standard D&C",
+      "found": false,
+      "position": -1,
+      "time_ms": 644.2056,
+      "score": 0,
+      "iterations": 131071,
+      "comparisons": 5698591,
+      "methylation_status": ""
+    },
+    {
+      "pattern": "CGTACGTACGTA",
+      "algorithm": "Quantum D&C",
+      "found": true,
+      "position": 1222454,
+      "time_ms": 0.2865,
+      "score": 0.7833,
+      "iterations": 14,
+      "comparisons": 720,
+      "methylation_status": ""
+    },
+    {
+      "pattern": "CGTACGTACGTA",
+      "algorithm": "Adaptive Quantum D&C",
+      "found": true,
+      "position": 2005533,
+      "time_ms": 0.4714,
+      "score": 0.85,
+      "iterations": 19,
+      "comparisons": 226,
+      "methylation_status": "PARTIAL (1/3)"
+    },
+    {
+      "pattern": "CGTACGTACGTA",
+      "algorithm": "Exact Match (BLAST-Compatible)",
+      "found": false,
+      "position": -1,
+      "time_ms": 211.5317,
+      "score": 0,
+      "iterations": 3988610,
+      "comparisons": 47863320,
+      "methylation_status": ""
+    },
+    {
+      "pattern": "GCGC",
+      "algorithm": "Standard D&C",
+      "found": true,
+      "position": 1291,
+      "time_ms": 0.2071,
+      "score": 0,
+      "iterations": 56,
+      "comparisons": 1847,
+      "methylation_status": ""
+    },
+    {
+      "pattern": "GCGC",
+      "algorithm": "Quantum D&C",
+      "found": true,
+      "position": 0,
+      "time_ms": 0.069,
+      "score": 0.95,
+      "iterations": 9,
+      "comparisons": 4,
+      "methylation_status": ""
+    },
+    {
+      "pattern": "GCGC",
+      "algorithm": "Adaptive Quantum D&C",
+      "found": true,
+      "position": 140551,
+      "time_ms": 0.0739,
+      "score": 1.1,
+      "iterations": 5,
+      "comparisons": 14,
+      "methylation_status": "METHYLATED (1/1)"
+    },
+    {
+      "pattern": "GCGC",
+      "algorithm": "Exact Match (BLAST-Compatible)",
+      "found": true,
+      "position": 1291,
+      "time_ms": 0.0722,
+      "score": 1.0,
+      "iterations": 1292,
+      "comparisons": 4,
+      "methylation_status": "UNMETHYLATED (0/1)"
+    },
+    {
+      "pattern": "TACGT",
+      "algorithm": "Standard D&C",
+      "found": true,
+      "position": 65,
+      "time_ms": 0.0132,
+      "score": 0,
+      "iterations": 17,
+      "comparisons": 98,
+      "methylation_status": ""
+    },
+    {
+      "pattern": "TACGT",
+      "algorithm": "Quantum D&C",
+      "found": true,
+      "position": 3092144,
+      "time_ms": 0.1254,
+      "score": 0.96,
+      "iterations": 13,
+      "comparisons": 160,
+      "methylation_status": ""
+    },
+    {
+      "pattern": "TACGT",
+      "algorithm": "Adaptive Quantum D&C",
+      "found": true,
+      "position": 2089988,
+      "time_ms": 0.0931,
+      "score": 0.96,
+      "iterations": 6,
+      "comparisons": 42,
+      "methylation_status": "UNMETHYLATED (0/1)"
+    },
+    {
+      "pattern": "TACGT",
+      "algorithm": "Exact Match (BLAST-Compatible)",
+      "found": true,
+      "position": 65,
+      "time_ms": 0.0051,
+      "score": 1.0,
+      "iterations": 66,
+      "comparisons": 5,
+      "methylation_status": "METHYLATED (1/1)"
+    },
+    {
+      "pattern": "TTAA",
+      "algorithm": "Standard D&C",
+      "found": true,
+      "position": 398,
+      "time_ms": 0.0636,
+      "score": 0,
+      "iterations": 27,
+      "comparisons": 601,
+      "methylation_status": ""
+    },
+    {
+      "pattern": "TTAA",
+      "algorithm": "Quantum D&C",
+      "found": true,
+      "position": 560907,
+      "time_ms": 0.0879,
+      "score": 0.95,
+      "iterations": 12,
+      "comparisons": 36,
+      "methylation_status": ""
+    },
+    {
+      "pattern": "TTAA",
+      "algorithm": "Adaptive Quantum D&C",
+      "found": true,
+      "position": 1064410,
+      "time_ms": 0.0747,
+      "score": 0.95,
+      "iterations": 8,
+      "comparisons": 48,
+      "methylation_status": "No CpG"
+    },
+    {
+      "pattern": "TTAA",
+      "algorithm": "Exact Match (BLAST-Compatible)",
+      "found": true,
+      "position": 398,
+      "time_ms": 0.0214,
+      "score": 1.0,
+      "iterations": 399,
+      "comparisons": 4,
+      "methylation_status": "No CpG"
+    },
+    {
+      "pattern": "GATC",
+      "algorithm": "Standard D&C",
+      "found": true,
+      "position": 10,
+      "time_ms": 0.0056,
+      "score": 0,
+      "iterations": 17,
+      "comparisons": 15,
+      "methylation_status": ""
+    },
+    {
+      "pattern": "GATC",
+      "algorithm": "Quantum D&C",
+      "found": true,
+      "position": 891932,
+      "time_ms": 0.099,
+      "score": 0.95,
+      "iterations": 14,
+      "comparisons": 40,
+      "methylation_status": ""
+    },
+    {
+      "pattern": "GATC",
+      "algorithm": "Adaptive Quantum D&C",
+      "found": true,
+      "position": 1531288,
+      "time_ms": 0.0366,
+      "score": 1.0,
+      "iterations": 5,
+      "comparisons": 3,
+      "methylation_status": "EXACT_MATCH"
+    },
+    {
+      "pattern": "GATC",
+      "algorithm": "Exact Match (BLAST-Compatible)",
+      "found": true,
+      "position": 10,
+      "time_ms": 0.0015,
+      "score": 1.0,
+      "iterations": 11,
+      "comparisons": 4,
+      "methylation_status": "No CpG"
+    },
+    {
+      "pattern": "CTAG",
+      "algorithm": "Standard D&C",
+      "found": true,
+      "position": 332,
+      "time_ms": 0.0479,
+      "score": 0,
+      "iterations": 25,
+      "comparisons": 426,
+      "methylation_status": ""
+    },
+    {
+      "pattern": "CTAG",
+      "algorithm": "Quantum D&C",
+      "found": true,
+      "position": 347588,
+      "time_ms": 0.1276,
+      "score": 0.95,
+      "iterations": 13,
+      "comparisons": 284,
+      "methylation_status": ""
+    },
+    {
+      "pattern": "CTAG",
+      "algorithm": "Adaptive Quantum D&C",
+      "found": true,
+      "position": 1064370,
+      "time_ms": 0.0988,
+      "score": 0.95,
+      "iterations": 9,
+      "comparisons": 80,
+      "methylation_status": "No CpG"
+    },
+    {
+      "pattern": "CTAG",
+      "algorithm": "Exact Match (BLAST-Compatible)",
+      "found": true,
+      "position": 332,
+      "time_ms": 0.0185,
+      "score": 1.0,
+      "iterations": 333,
+      "comparisons": 4,
+      "methylation_status": "No CpG"
+    },
+    {
+      "pattern": "AATG",
+      "algorithm": "Standard D&C",
+      "found": true,
+      "position": 1019,
+      "time_ms": 0.1572,
+      "score": 0,
+      "iterations": 48,
+      "comparisons": 1401,
+      "methylation_status": ""
+    },
+    {
+      "pattern": "AATG",
+      "algorithm": "Quantum D&C",
+      "found": true,
+      "position": 997153,
+      "time_ms": 0.0671,
+      "score": 0.95,
+      "iterations": 10,
+      "comparisons": 4,
+      "methylation_status": ""
+    },
+    {
+      "pattern": "AATG",
+      "algorithm": "Adaptive Quantum D&C",
+      "found": true,
+      "position": 2041600,
+      "time_ms": 0.1205,
+      "score": 1.0,
+      "iterations": 12,
+      "comparisons": 99,
+      "methylation_status": "EXACT_MATCH"
+    },
+    {
+      "pattern": "AATG",
+      "algorithm": "Exact Match (BLAST-Compatible)",
+      "found": true,
+      "position": 1019,
+      "time_ms": 0.0576,
+      "score": 1.0,
+      "iterations": 1020,
+      "comparisons": 4,
+      "methylation_status": "No CpG"
+    }
+  ]
+}
